@@ -23,6 +23,11 @@ const projectGroups = [
         description: "Step-by-step recipes in English and Vietnamese.",
         url: "https://recipe-sepia-three.vercel.app/",
       },
+      {
+        name: "Hán Việt Go",
+        description: "Chinese vocabulary for Vietnamese speakers, taught as a 10-stop game.",
+        url: "https://main.han-viet-go.pages.dev/",
+      },
     ],
   },
   {
