@@ -3,114 +3,71 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Willy – Developer & Maker</title>
-  <meta name="description" content="Hi, I'm Willy. I build web tools, mobile apps and browser extensions." />
+  <title>Willy, web developer</title>
+  <meta name="description" content="Willy is a web developer who builds learning tools, everyday apps and browser extensions." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
-
-  <!-- ============ NAV ============ -->
-  <header class="nav">
-    <div class="container nav-inner">
-      <a href="#top" class="logo">T<span>.</span></a>
-      <nav class="nav-links" id="navLinks">
+  <div class="layout">
+    <!-- ============ PROFILE ============ -->
+    <header class="profile">
+      <!-- TODO: replace with <img class="avatar" src="assets/avatar.jpg" alt="Willy" /> -->
+      <div class="avatar" aria-hidden="true">W</div>
+      <div>
+        <h1>Willy</h1>
+        <p class="role">Web developer</p>
+        <!-- TODO: add your city: <p class="city">Your city</p> -->
+      </div>
+      <a class="btn" href="mailto:thienthach96@gmail.com">Email me</a>
+      <nav class="nav" aria-label="On this page">
         <a href="#about">About</a>
-        <a href="#web">Web</a>
-        <a href="#apps">Apps</a>
-        <a href="#extensions">Extensions</a>
-        <a href="#contact">Contact</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com/ThachThanhThien" target="_blank" rel="noopener">GitHub</a>
       </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
+    </header>
 
-  <main id="top">
-    <!-- ============ HERO ============ -->
-    <section class="hero container" id="about">
-      <div class="hero-text reveal">
-        <p class="eyebrow">👋 Hello, I'm</p>
-        <!-- TODO: replace with your name & intro -->
-        <h1><span class="gradient">Willy</span></h1>
-        <p class="lead">
-          A developer who loves building small, useful things — learning tools for the web,
-          mobile apps that help with everyday life, and browser extensions that make the
-          internet a little nicer.
+    <main class="content">
+      <!-- ============ ABOUT ============ -->
+      <section class="about" id="about">
+        <h2>I build learning tools, everyday apps and browser extensions.</h2>
+        <p>
+          My work is mostly on the web, with TypeScript, Angular and React. I also write
+          self-paced courses for developers, 36 so far, on subjects from Python and SQL to
+          cloud, security and AI.
         </p>
-        <div class="hero-cta">
-          <a href="#web" class="btn btn-primary">See my projects</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        <!-- TODO: add one or two sentences: your current role, experience and the work you're looking for -->
+      </section>
+
+      <!-- ============ PROJECTS (data lives in script.js) ============ -->
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="groups" id="projectGroups">
+          <noscript>Please turn on JavaScript to see the project list.</noscript>
         </div>
-        <ul class="stats">
-          <li><strong>3</strong><span>Web projects</span></li>
-          <li><strong>3</strong><span>Mobile apps</span></li>
-          <li><strong>3</strong><span>Extensions</span></li>
-        </ul>
-      </div>
-      <div class="hero-visual reveal">
-        <div class="avatar">
-          <!-- TODO: replace with <img src="assets/avatar.jpg" alt="Thien"> -->
-          <span>T</span>
-        </div>
-        <div class="floating f1">📚</div>
-        <div class="floating f2">🧰</div>
-        <div class="floating f3">🍳</div>
-        <div class="floating f4">🧩</div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ============ WEB PROJECTS ============ -->
-    <section class="section container" id="web">
-      <div class="section-head reveal">
-        <p class="eyebrow">Web</p>
-        <h2>Web projects</h2>
-        <p>Open them right in your browser.</p>
-      </div>
-      <div class="cards" id="webCards"></div>
-    </section>
+      <!-- ============ SKILLS ============ -->
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>TypeScript</dt><dd>Toolbox, Recipe, Flash Card</dd></div>
+          <div><dt>Angular</dt><dd>Toolbox, Recipe</dd></div>
+          <div><dt>React</dt><dd>Flash Card</dd></div>
+          <div><dt>NestJS and SQLite</dt><dd>Recipe's API</dd></div>
+          <div><dt>HTML, CSS and JavaScript</dt><dd>Learning Portal</dd></div>
+        </dl>
+      </section>
 
-    <!-- ============ APPS ============ -->
-    <section class="section container" id="apps">
-      <div class="section-head reveal">
-        <p class="eyebrow">Mobile</p>
-        <h2>Apps</h2>
-        <p>Small apps for everyday life.</p>
-      </div>
-      <div class="showcase" id="appList"></div>
-    </section>
-
-    <!-- ============ EXTENSIONS ============ -->
-    <section class="section container" id="extensions">
-      <div class="section-head reveal">
-        <p class="eyebrow">Browser</p>
-        <h2>Extensions</h2>
-        <p>Make your browser work better for you.</p>
-      </div>
-      <div class="showcase" id="extList"></div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="section container" id="contact">
-      <div class="contact-box reveal">
-        <h2>Let's connect</h2>
-        <p>Have feedback, an idea, or just want to say hi? I'd love to hear from you.</p>
-        <!-- TODO: update your links -->
-        <div class="socials">
-          <a class="btn btn-primary" href="mailto:thienthach96@gmail.com">✉️ Email me</a>
-          <a class="btn btn-ghost" href="https://github.com/ThachThanhThien" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">© <span id="year"></span> Thien. Made with ☕ and curiosity.</div>
-  </footer>
+      <footer class="footer">
+        <span>© <span id="year">2026</span> Willy</span>
+        <a href="mailto:thienthach96@gmail.com">thienthach96@gmail.com</a>
+      </footer>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>
